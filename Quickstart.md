@@ -1,0 +1,14 @@
+If you are calling a REST operation you will need to create a gateway to manage the request. There are a few different ones but the most basic is called `PortalGateway`.
+
+Create an instance of that by specifying the root url of your server and an `ISerializer` unless you have initialised a default serializer to use.
+
+```c#
+var gateway = new PortalGateway("http://sampleserver3.arcgisonline.com/ArcGIS/");
+```
+
+Now you have access to the various operations supported by it. For example to call a query against a service just do
+
+```c#
+var queryPoint = new Query("Earthquakes/EarthquakesFromLastSevenDays/MapServer/0".AsEndpoint());
+var resultPoint = await gateway.Query<Point>(queryPoint);
+```
