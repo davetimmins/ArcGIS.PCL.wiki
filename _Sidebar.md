@@ -26,6 +26,7 @@
   * [[HttpClientFactory|HttpClientFactory]]
   * [[Operations|Operations]]
     * [[Writing new operations|NewOperations]]
+      * [[Example of a new operation|SampleNewOperation]]
     * [[Query Operations|QueryOperation]]
     * [[Find|FindOperation]]
 
