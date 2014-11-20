@@ -27,6 +27,7 @@
   * [[Operations|Operations]]
     * [[Writing new operations|NewOperations]]
       * [[Example of a new operation|SampleNewOperation]]
+      * [[Posting attachments|PostAttachmentsOperation]]
     * [[Query Operations|QueryOperation]]
     * [[Find|FindOperation]]
 
