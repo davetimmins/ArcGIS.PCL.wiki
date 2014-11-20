@@ -2,7 +2,7 @@ Use ArcGIS Server REST resources without an official SDK.
 
 It can also be used for just working with types and as well as some ArcGIS Server types you can also use GeoJSON FeatureCollections with the ability to convert GeoJSON <-> ArcGIS Features.
 
-A typical use case would be the need to call some ArcGIS REST resource from server .NET code or maybe a console app. Works with .NET for Windows Store apps, .NET framework 4 and higher, Windows Phone 8 and higher and Xamarin iOS and Android.
+A typical use case would be the need to call some ArcGIS REST resource from server .NET code or maybe a console app. Works with .NET for Windows Store apps, .NET framework 4.5 and higher, Windows Phone 8.1 and higher and Xamarin iOS and Android.
 
 Supports the following as typed operations:
 
@@ -26,3 +26,4 @@ Supports the following as typed operations:
  - `StartService` - admin operation to start a service
  - `StopService` - admin operation to stop a service
 
+You can also write your own operations to extend the operations available.
