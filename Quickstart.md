@@ -2,7 +2,13 @@ If you are calling a REST operation you will need to create a gateway to manage 
 
 Create an instance of that by specifying the root url of your server and an `ISerializer` unless you have initialised a default serializer to use.
 
+To initialise a default serializer call the static `Init` method once somewhere before you create a new gateway or tokenprovider.
+
 ```c#
+// somewhere near the app start
+JsonDotNetSerializer.Init(); // Using Json.NET
+
+// when you need to call the REST API
 var gateway = new PortalGateway("http://sampleserver3.arcgisonline.com/ArcGIS/");
 ```
 
