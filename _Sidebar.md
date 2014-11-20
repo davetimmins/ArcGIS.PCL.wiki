@@ -26,3 +26,4 @@
   * [[HttpClientFactory|HttpClientFactory]]
   * [[Operations|Operations]]
   * [[Serializers|Serializers]] 
+  * [[Writing new operations|NewOperations]]
