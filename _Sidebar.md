@@ -15,6 +15,7 @@
     * [[ArcGIS Server Admin Endpoint|ArcGISServerAdminEndpoint]]
     * [[Absolute Endpoint|AbsoluteEndpoint]]
   * [[Examples|Examples]]
+  * [[Extension Methods|ExtensionMethods]]
   * [[Gateways|Gateways]]
     * [[Portal Gateway|PortalGateway]]
       * [[Secure Portal Gateway|SecurePortalGateway]]
