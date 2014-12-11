@@ -10,4 +10,4 @@ If you have individual GeoJSON features then you can use the `ToGeometry` method
 
 And for individual ArcGIS features there is the `ToGeoJson` on the `IGeometry` interface.
 
-To see it in action you can try http://arcgisgeojson.azurewebsites.net/ 
+To see it in action you can try http://arcgisgeojson.azurewebsites.net/Features 
