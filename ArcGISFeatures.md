@@ -1,0 +1,3 @@
+An ArcGIS Feature represents some geometry and associated attribute data. It is used in a fair amount of the ArcGIS REST (HTTP) operations. Even though you are using the feature in C# it can be used directly in a web application with the Esri JS API since it will serialize to a JSON object that can be parsed as a valid client side feature.
+
+There are a couple of helper properties for getting the `ObjectID` and `GlobalID` of the feature if they exist (the check is not case sensitive since different services can use different casing).
