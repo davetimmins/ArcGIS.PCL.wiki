@@ -1,6 +1,6 @@
 Do you want to convert ArcGIS Features into their GeoJSON equivalent, go for it.
 
-Using you collection of `List<Feature<IGeometry>>` you can just call the extension method `ToFeatureCollection` and you will get back a corresponding `FeatureCollection<IGeoJsonGeometry>`.
+Using your collection of `List<Feature<IGeometry>>` you can just call the extension method `ToFeatureCollection` and you will get back a corresponding `FeatureCollection<IGeoJsonGeometry>`.
 
 If you want to go the other way and convert a GeoJSON feature collection into ArcGIS Features then just use `ToFeatures`.
 
