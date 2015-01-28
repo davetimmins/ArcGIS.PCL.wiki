@@ -25,6 +25,7 @@
     * [[ArcGIS Features|ArcGISFeatures]]
     * [[GeoJSON|GeoJSON]]
   * [[HttpClientFactory|HttpClientFactory]]
+    * [[Runscope Logging|Runscope]]
   * [[Operations|Operations]]
     * [[Writing new operations|NewOperations]]
       * [[Example of a new operation|SampleNewOperation]]
