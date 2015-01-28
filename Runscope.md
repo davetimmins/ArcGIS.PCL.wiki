@@ -24,5 +24,4 @@ ArcGIS.ServiceModel.HttpClientFactory.Get = (() =>
 });
 ```
 
-Now when you make calls you can see them coming through in the bucket you configured
-
+Now when you make calls you can see them coming through in the bucket you configured.
