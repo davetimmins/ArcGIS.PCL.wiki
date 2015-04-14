@@ -1,0 +1,1 @@
+There is some internal logging for requests in the various token providers and ArcGIS Server gateways. This is done using [LibLog](https://github.com/damianh/LibLog) so if you use one of the supported logging libraries in your client application you will automagically see the log output from ArcGIS.PCL (note that you will need to monitor DEBUG log events to see the output).
