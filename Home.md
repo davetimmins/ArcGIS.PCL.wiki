@@ -20,6 +20,7 @@ Supports the following as typed operations:
  - `Buffer<T>` - buffers geometries by the distance requested
  - `DescribeSite` - returns a url for every service discovered
  - `Ping` - verify that the server can be accessed
+ - `Info` - return the server information such as version and token authentication settings
  - `PublicKey` - admin operation to get public key used for encryption of token requests
  - `ServiceStatus` - admin operation to get the configured and actual status of a service
  - `ServiceReport` - admin operation to get the service report
