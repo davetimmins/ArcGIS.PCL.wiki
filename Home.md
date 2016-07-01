@@ -26,5 +26,8 @@ Supports the following as typed operations:
  - `ServiceReport` - admin operation to get the service report
  - `StartService` - admin operation to start a service
  - `StopService` - admin operation to stop a service
+ - `DescribeServices` - return services information (name, sublayers etc.)
+ - `DescribeService` - return service information (name, sublayers etc.)
+ - `DescribeLayer` - return layer information
 
 You can also write your own operations to extend the operations available.
